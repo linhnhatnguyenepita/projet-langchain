@@ -1,0 +1,13 @@
+.env
+document.md
+projet_langchain/
+.gitnexus
+AGENTS.md
+CLAUDE.md
+.claude
+database.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+docs/
