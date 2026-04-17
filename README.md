@@ -4,21 +4,11 @@ Agent LangChain avec 15 outils (base SQLite, cours boursiers réels via yfinance
 recherche web Tavily, calculs financiers, recommandation, portefeuille, REPL Python),
 mémoire conversationnelle et interface Streamlit.
 
-## Parties implémentées (16/20)
-
-| Partie | Intitulé | Points |
-|--------|---------------------------------------------|--------|
-| A1 | Base de données SQLite (`sqlite3`)          | 2 pts  |
-| A2 | Cours boursiers réels (yfinance)            | 2 pts  |
-| A3 | Recherche web (TavilySearch)                | 2 pts  |
-| B1 | Calcul de portefeuille boursier             | 2 pts  |
-| B2 | PythonREPLTool (`langchain_experimental`)   | 4 pts  |
-| C1 | Interface Streamlit                         | 2 pts  |
-| C2 | Mémoire conversationnelle                   | 2 pts  |
-
 > D1 (API REST FastAPI) volontairement non traité.
 
 ## Prérequis
+
+> Cloner le fichier .env.example en renommant .env et remplir avec votre clé
 
 - Python 3.10+
 - Clés API :
